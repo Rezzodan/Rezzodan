@@ -1,13 +1,13 @@
 ### Hi, I'm Danil
 
-Two tracks — pick the one that matches the role you are hiring for.
+Full-Stack developer (.NET / Python / React) with a parallel Blue Team / Application Security track.
 
 **English B1** · Vietnam (UTC+7) · open to remote
 
 | Track | Focus | Portfolio |
 |-------|--------|-----------|
 | **Full-Stack** | .NET / Python / React · 2.5+ years production fintech | [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
-| **Security** | Blue Team · AppSec labs · SIEM / IDS / IR | [Portfolio](https://github.com/Rezzodan/Portfolio) |
+| **Security** | Blue Team · Application Security · SIEM / IDS / IR | [Portfolio](https://github.com/Rezzodan/Portfolio) |
 
 - Built and ran a production fintech platform (7 services: ASP.NET Core, Python, React, Docker, Traefik)
 - Home lab: Wazuh SIEM, Suricata IDS, incident reports, [SSH brute-force monitor](https://github.com/Rezzodan/Portfolio/tree/main/cybersecurity/purplebot) with tests and CI
