@@ -1,21 +1,21 @@
 ### Hi, I'm Danil
 
-Security-focused engineer with a Full-Stack production background — transitioning to **Blue Team / SOC L1** and **Application Security**.
+Information security specialist — **SOC / Blue Team** — with a Software Engineer background in production fintech.
 
-**English B1** · Vietnam (UTC+7) · open to remote
+**English B2** · Vietnam · open to remote
 
 | Track | Focus | Portfolio |
 |-------|--------|-----------|
-| **Security** | Blue Team · Application Security · SIEM / IDS / IR | [Portfolio](https://github.com/Rezzodan/Portfolio) |
-| **Full-Stack** | .NET / Python / React · nearly 3 years production fintech | [fullstack-portfolio](https://github.com/Rezzodan/fullstack-portfolio) |
+| **SOC / Blue Team** | Alert triage · SIEM (Wazuh) · IDS (Suricata) · incident response | [Portfolio](https://github.com/Rezzodan/Portfolio) |
+| **DevSecOps** | Hardened Linux / Docker production · TLS perimeter · secrets management · CI with tests | [Portfolio](https://github.com/Rezzodan/Portfolio) |
 
-- Nearly 3 years operating a fintech platform (7 services): Linux, Docker, Traefik, incidents, PII protection
-- Home lab: Wazuh SIEM (custom SQLi detection rule), Suricata IDS, IR reports, [SSH brute-force monitor](https://github.com/Rezzodan/Portfolio/tree/main/cybersecurity/purplebot) with tests and CI
-- Learning: Google Cybersecurity Certificate (4 of 8 courses)
+- Nearly 3 years securing a production fintech platform that processes personal and financial data: 7+ incidents resolved, PII protection, access separation across 7 services
+- Security Operations Lab: Wazuh SIEM (custom SQLi detection rule), Suricata IDS, 5 incident reports, [SSH brute-force monitor](https://github.com/Rezzodan/Portfolio/tree/main/cybersecurity/purplebot) with tests and CI
+- Google Cybersecurity Certificate (4 of 8 courses)
 
-| Security & Blue Team | Infrastructure & Ops | Development |
-|----------------------|----------------------|-------------|
-| Wazuh · Suricata · Wireshark · Nmap | Linux · Docker · Traefik · TLS | C# / ASP.NET Core · Python |
-| OWASP Top 10 · NIST CSF · IR reports | DNS · Postfix · GitHub Actions · Bash | React / TypeScript · PostgreSQL |
+| Security & Blue Team | Infrastructure & DevSecOps |
+|----------------------|----------------------------|
+| Wazuh · Suricata · Wireshark · tcpdump · Nmap | Linux · Docker · Traefik · TLS · PostgreSQL |
+| MITRE ATT&CK · NIST CSF · OWASP Top 10 · IR reports | GitHub Actions · secrets management · Python · Bash |
 
-malooyy6@gmail.com · [Telegram @rezzodan](https://t.me/rezzodan)
+malooyy6@gmail.com · Telegram [@rezzodan](https://t.me/rezzodan)
