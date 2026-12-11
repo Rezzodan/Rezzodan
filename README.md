@@ -4,18 +4,13 @@ Information security specialist — **SOC / Blue Team** — with a Software Engi
 
 **English B2** · Vietnam · open to remote
 
-| Track | Focus | Portfolio |
-|-------|--------|-----------|
-| **SOC / Blue Team** | Alert triage · SIEM (Wazuh) · IDS (Suricata) · incident response | [Portfolio](https://github.com/Rezzodan/Portfolio) |
-| **DevSecOps** | Hardened Linux / Docker production · TLS perimeter · secrets management · CI with tests | [Portfolio](https://github.com/Rezzodan/Portfolio) |
-
-- Nearly 3 years securing a production fintech platform that processes personal and financial data: 7+ incidents resolved, PII protection, access separation across 7 services
-- Security Operations Lab: Wazuh SIEM (custom SQLi detection rule), Suricata IDS, 5 incident reports, [SSH brute-force monitor](https://github.com/Rezzodan/Portfolio/tree/main/cybersecurity/purplebot) with tests and CI
+- Since March 2024 (about 2 years 9 months) working with a production fintech platform that processes personal and financial data: incident investigation, PII protection, access separation across 7 services
+- Detection practice: Wazuh SIEM (custom SQLi detection rule), Suricata IDS, course investigation notes, [SSH brute-force monitor](https://github.com/Rezzodan/Portfolio/tree/main/cybersecurity/purplebot) with tests and CI
 - Google Cybersecurity Certificate (4 of 8 courses)
 
-| Security & Blue Team | Infrastructure & DevSecOps |
-|----------------------|----------------------------|
+| Security & Blue Team | Infrastructure |
+|----------------------|----------------|
 | Wazuh · Suricata · Wireshark · tcpdump · Nmap | Linux · Docker · Traefik · TLS · PostgreSQL |
-| MITRE ATT&CK · NIST CSF · OWASP Top 10 · IR reports | GitHub Actions · secrets management · Python · Bash |
+| MITRE ATT&CK · NIST CSF · OWASP Top 10 · incident notes | GitHub Actions · secrets management · Python · Bash |
 
-malooyy6@gmail.com · Telegram [@rezzodan](https://t.me/rezzodan)
+[Portfolio](https://github.com/Rezzodan/Portfolio) · malooyy6@gmail.com · Telegram [@rezzodan](https://t.me/rezzodan)
