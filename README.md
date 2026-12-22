@@ -6,7 +6,7 @@ Information security specialist — **SOC / Blue Team** — with a Software Engi
 
 - Since March 2024 (about 2 years 9 months) working with a production fintech platform that processes personal and financial data: incident investigation, PII protection, access separation across 7 services
 - Detection practice: Wazuh SIEM (custom SQLi detection rule), Suricata IDS, course investigation notes, [SSH brute-force monitor](https://github.com/Rezzodan/Portfolio/tree/main/cybersecurity/purplebot) with tests and CI
-- Google Cybersecurity Certificate (4 of 8 courses)
+- Google Cybersecurity Certificate (5 of 8 courses)
 
 | Security & Blue Team | Infrastructure |
 |----------------------|----------------|
