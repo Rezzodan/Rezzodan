@@ -1,12 +1,12 @@
 ### Hi, I'm Danil
 
-Information security specialist — **SOC / Blue Team** — with a Software Engineer background in production fintech.
+Information security specialist — **SOC / Blue Team** — in production fintech.
 
 **English B2** · Vietnam · open to remote
 
-- Since March 2024 (about 2 years 9 months) working with a production fintech platform that processes personal and financial data: incident investigation, PII protection, access separation across 7 services
+- Since March 2024 securing a fintech platform with 10,000+ clients and 1,500+ partners: incident investigation, SIEM tuning, personal data protection, access segmentation across 7 services
 - Detection practice: Wazuh SIEM (custom SQLi detection rule), Suricata IDS, course investigation notes, [SSH brute-force monitor](https://github.com/Rezzodan/Portfolio/tree/main/cybersecurity/purplebot) with tests and CI
-- Google Cybersecurity Certificate (6 of 8 courses)
+- Google Cybersecurity Certificate (6 of 9 courses)
 
 | Security & Blue Team | Infrastructure |
 |----------------------|----------------|
